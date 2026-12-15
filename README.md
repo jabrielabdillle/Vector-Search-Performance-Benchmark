@@ -1,4 +1,4 @@
-# ML Systems Trade-off Lab
+# Vector Search Performance Benchmark
 
 An experimental study of vector retrieval: which configuration gives the best retrieval quality within a latency and memory budget? Compare exact search, HNSW and IVF-PQ, then compare Faiss with pgvector and OpenSearch. Spark and GPU embedding are later scale experiments.
 
